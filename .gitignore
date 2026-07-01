@@ -7,3 +7,7 @@ __pycache__/
 .streamlit/secrets.toml
 artifacts/
 output/
+build/
+dist/
+release/
+*.spec.bak

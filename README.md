@@ -57,6 +57,32 @@ cd bilingual-newsroom-agent
 
 在其他 Windows 设备上使用时，分别克隆仓库并执行同样的安装步骤即可。
 
+## Windows EXE 便携版
+
+不想安装 Python 时，可以从 GitHub Releases 下载
+`BilingualNewsroomAgent-Windows-x64.zip`：
+
+1. 完整解压ZIP，不能只复制其中的EXE。
+2. 双击 `BilingualNewsroomAgent.exe`。
+3. 浏览器会自动打开本地界面。
+4. 使用期间保持控制台窗口打开，关闭窗口即可停止程序。
+
+EXE同样只监听 `127.0.0.1`。便携包体积较大是因为包含Python、Streamlit、
+PDF、Word和图片解析依赖。
+
+开发者重新构建：
+
+```powershell
+.\scripts\build_exe.ps1
+```
+
+输出位置：
+
+```text
+dist\BilingualNewsroomAgent\BilingualNewsroomAgent.exe
+release\BilingualNewsroomAgent-Windows-x64.zip
+```
+
 ## 模型配置
 
 界面支持任何兼容 OpenAI Chat Completions 的接口：
